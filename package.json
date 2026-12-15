@@ -1,0 +1,16 @@
+{
+  "name": "blokbay-blinks-action-server",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Reference Solana Actions (Blinks) server for non-custodial split payments: one buyer-signed transaction pays the merchant and a platform fee in USDC or USDT, with a Solana Pay reference and verification from the finalized transaction. Zero dependencies, TypeScript, Node.js 23.6+.",
+  "keywords": ["solana", "solana actions", "blinks", "solana pay", "usdc", "usdt", "split payment", "non-custodial", "payment link"],
+  "license": "MIT",
+  "author": "Blokbay <mail@blokbay.com>",
+  "homepage": "https://blokbay.com/crypto-payment-gateway",
+  "type": "module",
+  "engines": { "node": ">=23.6" },
+  "scripts": {
+    "start": "node src/server.ts",
+    "test": "node --test test/*.test.ts"
+  }
+}
